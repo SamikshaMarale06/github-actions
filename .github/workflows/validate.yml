@@ -15,5 +15,5 @@ jobs:
       run: test -f script.js
 
     - name: validate js code
-      run: test --check script.js
+      run: node --check script.js
         
